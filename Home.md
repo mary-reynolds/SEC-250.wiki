@@ -7,3 +7,5 @@
 ## Section Notes
 
 ### Vocab
+
+Kusto Query Language (KQL)
