@@ -14,9 +14,9 @@
 
 * Used KQL to filter logs by:
 
-* * Date range: 4/10/24 – 4/11/24
+ * Date range: 4/10/24 – 4/11/24
 
-* * IP address: 18.66.52.227
+ * IP address: 18.66.52.227
 
 * Analyzed 19 log results, paying close attention to:
 
