@@ -16,27 +16,27 @@
 
 * * Date range: 4/10/24 – 4/11/24
 
-> IP address: 18.66.52.227
+* * IP address: 18.66.52.227
 
 * Analyzed 19 log results, paying close attention to:
 
-> URLs accessed
+* * URLs accessed
 
-> Search queries
+* * Search queries
 
-> Response data
+* * Response data
 
 * Identified searches attempting to discover Dwake’s email address
 
 * Found a password reset request tied to:
 
-> dwake_audrey@owl-records.com
+* * dwake_audrey@owl-records.com
 
 * Traced how the operator answered security questions by pulling information directly from Dwake’s song lyrics:
 
-> Mother’s maiden name: Washington
+* * Mother’s maiden name: Washington
 
-> Childhood pet’s name: Fluffy
+* * Childhood pet’s name: Fluffy
 
 * Added additional query parameters using this information to narrow results further
 
@@ -44,27 +44,27 @@
 
 * Observed account takeover behavior:
 
-> Email account compromise
+* * Email account compromise
 
-> Followed by Instagram access and impersonation
+* * Followed by Instagram access and impersonation
 
 **Tools & Concepts Used**
 
 * Kusto Query Language (KQL)
 
-> Filtering large datasets
+* * Filtering large datasets
 
-> Adding parameters to isolate relevant activity
+* * Adding parameters to isolate relevant activity
 
 * Log analysis
 
-> Reviewing timestamps, URLs, and query strings
+* * Reviewing timestamps, URLs, and query strings
 
 * Account takeover techniques
 
-> Password reset abuse
+* * Password reset abuse
 
-> Credential recovery exploitation
+* * Credential recovery exploitation
 
 **Key Cybersecurity Takeaways**
 
