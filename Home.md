@@ -4,6 +4,8 @@
 
 [KC7 module 1](https://github.com/mary-reynolds/SEC-250/wiki/KC7-module-1)
 
+[Cyber mission activity](url)
+
 ## Section Notes
 
 ### Vocab
