@@ -19,84 +19,80 @@
 
 * Responded to incidents including:
 
-DDoS attacks
+  - DDoS attacks
 
-Malware identified through allied intelligence
+  - Malware identified through allied intelligence
 
-User protocol violations
+  - User protocol violations
 
-Damaged network infrastructure
+  - Damaged network infrastructure
 
-Used redundancy and security hardening to maintain availability
-
-Key takeaway: Planning and layered defenses early made later incidents easier to handle.
+**Key takeaway: Planning and layered defenses early made later incidents easier to handle.**
 
 **Defend**
 
-Focus: Real-time detection and access control decisions
+* Focus: Real-time detection and access control decisions
 
-Evaluated user activity based on:
+* Evaluated user activity based on:
 
-Time span and frequency of actions
+  - Time span and frequency of actions
 
-Location of access
+  - Location of access
 
-Type of activity (database access, file deletion, uploads, logins)
+  - Type of activity (database access, file deletion, uploads, logins)
 
-Denied access when behavior did not match normal user patterns
+* Denied access when behavior did not match normal user patterns
 
-Encountered false positives and false negatives:
+* Encountered false positives and false negatives:
 
-False positives slightly reduced usability
+  - False positives slightly reduced usability
 
-False negatives increased security risk
+  - False negatives increased security risk
 
-Prioritized security over convenience when activity appeared high-risk
+* Prioritized security over convenience when activity appeared high-risk
 
-Key takeaway: Patterns matter more than single events when detecting intrusions.
+**Key takeaway: Patterns matter more than single events when detecting intrusions.**
 
 **Analyze**
 
-Focus: Investigation and understanding attacker behavior
+* Focus: Investigation and understanding attacker behavior
 
-Reviewed activity logs to determine intent and severity
+* Reviewed activity logs to determine intent and severity
 
-Identified abnormal behavior such as:
+* Identified abnormal behavior such as:
 
-Repeated access attempts
+  - Repeated access attempts
 
-Sensitive data access
+  - Sensitive data access
 
-Large-scale file actions
+  - Large-scale file actions
 
-Used context (role, timing, location) to separate legitimate use from threats
+* Used context (role, timing, location) to separate legitimate use from threats
 
-Supported decision-making for response actions
-
-Key takeaway: Analysis bridges detection and response by turning data into decisions.
+**Key takeaway: Analysis bridges detection and response by turning data into decisions.**
 
 **Strike**
 
-Focus: Active response and mitigation
+* Focus: Active response and mitigation
 
-Took direct action to limit or stop malicious behavior
+* Took direct action to limit or stop malicious behavior
 
-Responded based on confidence level from analysis
+* Responded based on confidence level from analysis
 
-Balanced decisive action with risk of disrupting legitimate activity
+* Balanced decisive action with risk of disrupting legitimate activity
 
-Reinforced the importance of accuracy before escalation
+* Reinforced the importance of accuracy before escalation
 
 **Key takeaway: Strong responses depend on solid analysis and confidence in indicators.**
 
 **Skills & Concepts**
 
-Defense in depth
+* Defense in depth
 
-Incident detection and response
+* Incident detection and response
 
-Risk management and tradeoffs
+* Risk management and tradeoffs
 
-Log analysis and behavioral monitoring
+* Log analysis and behavioral monitoring
 
-Decision-making under pressure
+* Decision-making under pressure
