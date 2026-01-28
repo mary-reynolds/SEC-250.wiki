@@ -1,4 +1,4 @@
-**Lab Overview**
+# **Lab Overview**
 
 * Completed all four CyberMission simulation games: Protect, Defend, Analyze, and Strike
 
@@ -7,7 +7,7 @@
 * Made decisions balancing risk, cost, usability, and mission impact
 
 
-**Protect**
+## **Protect**
 
 * Focus: Planning, design, deployment, and resilience
 
@@ -29,7 +29,7 @@
 
 **Key takeaway: Planning and layered defenses early made later incidents easier to handle.**
 
-**Defend**
+## **Defend**
 
 * Focus: Real-time detection and access control decisions
 
@@ -53,7 +53,7 @@
 
 **Key takeaway: Patterns matter more than single events when detecting intrusions.**
 
-**Analyze**
+## **Analyze**
 
 * Focus: Investigation and understanding attacker behavior
 
@@ -71,7 +71,7 @@
 
 **Key takeaway: Analysis bridges detection and response by turning data into decisions.**
 
-**Strike**
+## **Strike**
 
 * Focus: Active response and mitigation
 
@@ -85,7 +85,7 @@
 
 **Key takeaway: Strong responses depend on solid analysis and confidence in indicators.**
 
-**Skills & Concepts**
+## **Skills & Concepts**
 
 * Defense in depth
 
