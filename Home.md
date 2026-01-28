@@ -4,7 +4,7 @@
 
 [KC7 module 1](https://github.com/mary-reynolds/SEC-250/wiki/KC7-module-1)
 
-[Cyber mission activity](url)
+[Cyber mission activity](https://github.com/mary-reynolds/SEC-250/wiki/Cyber-Mission-Activity%E2%80%90Protect%E2%80%90defend%E2%80%90analyze%E2%80%90strike)
 
 ## Section Notes
 
