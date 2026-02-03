@@ -10,7 +10,7 @@
 
 * Evaluated risk, compensating controls, and business trade-offs
 
-**## What I Did**
+## **What I Did**
 
 * Checked the target website to identify the Apache version
 
@@ -24,7 +24,7 @@
 
 * Confirmed system access but did not find hidden directories
 
-**## Tools / Concepts Used or Learned**
+## **Tools / Concepts Used or Learned**
 
 * prox01.cyber.local – using a remote VDI environment to perform security tasks
 
