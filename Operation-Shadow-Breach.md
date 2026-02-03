@@ -24,6 +24,14 @@
 
 * Confirmed system access but did not find hidden directories
 
+## **Important Commands Used / Learned**
+
+nmap -sV -sC -p- 10.0.17.5
+Used to scan the target system and identify open ports, running services, and versions. This is critical for reconnaissance and understanding the attack surface.
+
+ssh arodriquez@10.0.17.5 (or with a port if specified)
+Used to establish a remote session on the target system once valid credentials were obtained.
+
 ## **Tools / Concepts Used or Learned**
 
 * prox01.cyber.local – using a remote VDI environment to perform security tasks
