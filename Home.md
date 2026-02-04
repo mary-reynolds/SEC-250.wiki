@@ -10,6 +10,8 @@
 
 [Operation shadow breach notes](https://github.com/mary-reynolds/SEC-250/wiki/Operation-Shadow-Breach)
 
+[Access control lab part 1](https://github.com/mary-reynolds/SEC-250/wiki/Access-Control-Lab-part-1)
+
 ## Section Notes
 
 ### Vocab
